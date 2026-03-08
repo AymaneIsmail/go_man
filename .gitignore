@@ -1,0 +1,17 @@
+# Build output
+go_man
+tmp/
+
+# Go
+vendor/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+.claude
+CLAUDE.md
+GUIDE.md
